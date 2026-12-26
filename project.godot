@@ -10,7 +10,8 @@ config_version=5
 
 [application]
 
-config/name="Apple Run Beta"
+config/name="Apple Run Beta Core"
+config/tags=PackedStringArray("BETA CORE")
 run/main_scene="uid://sxhax6lahymf"
 config/features=PackedStringArray("4.4", "GL Compatibility")
 boot_splash/show_image=false
