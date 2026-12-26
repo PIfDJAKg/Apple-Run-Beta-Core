@@ -164,6 +164,7 @@ position = Vector2(3109, 840)
 script = ExtResource("6_v1vxq")
 hiden_objects = [NodePath("objects/money_group"), NodePath("objects/Warning_Sign"), NodePath("objects/Rock_node1"), NodePath("objects/Rock_node2"), NodePath("objects/Rock_node3"), NodePath("objects/Rock_node4"), NodePath("objects/Rock_node5"), NodePath("objects/Rock_node6"), NodePath("objects/Rock_node7"), NodePath("objects/Rock_node8"), NodePath("objects/Rock_node9"), NodePath("objects/Rock_node10"), NodePath("objects/Rock_node11"), NodePath("objects/Rock_node12"), NodePath("objects/Log_node"), NodePath("objects/Warning_Sign2"), NodePath("objects/Log_node2"), NodePath("objects/stump_node"), NodePath("objects/stump_node2"), NodePath("objects/shifrator"), NodePath("objects/shifrator2"), NodePath("objects/Run_NPC"), NodePath("objects/Run_NPC_2"), NodePath("objects/Coin"), NodePath("objects/Coin2"), NodePath("objects/Coin3"), NodePath("objects/Coin4"), NodePath("objects/Coin5"), NodePath("objects/Coin6"), NodePath("objects/Coin7"), NodePath("objects/Coin8"), NodePath("objects/Coin9")]
 move_speed = 700
+metadata/_custom_type_script = "uid://c1vcf56nq6oek"
 
 [node name="objects" type="Node2D" parent="objects_node"]
 
@@ -308,6 +309,8 @@ position = Vector2(960, 540)
 [node name="Dead_menu" parent="UI" instance=ExtResource("14_yc8or")]
 visible = false
 position = Vector2(960, 540)
+metadata/_edit_horizontal_guides_ = [-36.0, -114.0]
+metadata/_edit_vertical_guides_ = [1144.0, 842.0]
 
 [node name="SettingsGUI" parent="UI" instance=ExtResource("20_avk3d")]
 visible = false

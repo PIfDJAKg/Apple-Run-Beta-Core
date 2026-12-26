@@ -1,4 +1,6 @@
 extends Node2D
+class_name ObjectController
+
 
 var cooldown := false
 
@@ -7,8 +9,10 @@ var cooldown := false
 @export var move_speed: int = 600
 var earse_objects_list: Array[Node] = []
 
+
 func _ready() -> void:
 	_spawn_new_rock()
+
 
 func _clear_object_list() -> void:
 	for earsed_object in earse_objects_list:
@@ -16,12 +20,14 @@ func _clear_object_list() -> void:
 		hiden_objects.append(earsed_object)
 	earse_objects_list.clear()
 
+
 func _spawn_coin(coin_position) -> void:
 	randomize()
 	if randi_range(0, 2) == 0: 
 		var coin := _get_some_hidden_object("coin")
 		if coin:
 			coin.global_position = coin_position
+
 
 func _spawn_coin_group() -> void:
 	if !cooldown:
@@ -36,6 +42,7 @@ func _spawn_coin_group() -> void:
 		$Objects_Spawn_Timer.wait_time = 2
 		$Objects_Spawn_Timer.start()
 
+
 func _spawn_new_stump() -> void:
 	if !cooldown:
 		cooldown = true
@@ -48,7 +55,8 @@ func _spawn_new_stump() -> void:
 		
 		$Objects_Spawn_Timer.wait_time = 1.6
 		$Objects_Spawn_Timer.start()
-	
+
+
 func _spawn_new_rock() -> void:
 	if cooldown == false:
 		cooldown = true
@@ -69,6 +77,7 @@ func _spawn_new_rock() -> void:
 		$Objects_Spawn_Timer.wait_time = randf_range(0.6, 1.3)
 		$Objects_Spawn_Timer.start()
 
+
 func _spawn_new_log() -> void:
 	if !cooldown:
 		cooldown = true
@@ -88,6 +97,7 @@ func _spawn_new_log() -> void:
 			$Objects_Spawn_Timer.wait_time = 0.2
 			$Objects_Spawn_Timer.start()
 
+
 func _spawn_new_shifrator() -> void:
 	var shifrator_obj := _get_some_hidden_object("shifrator")
 	shifrator_obj.global_position = $objects.global_position
@@ -95,7 +105,8 @@ func _spawn_new_shifrator() -> void:
 	randomize()
 	$Objects_Spawn_Timer.wait_time = randf_range(0.6, 1.3)
 	$Objects_Spawn_Timer.start()
-	
+
+
 func _spawn_new_npc() -> void:
 	if !cooldown:
 		print("spawn npc")
@@ -112,6 +123,7 @@ func _spawn_new_npc() -> void:
 		randomize()
 		$Objects_Spawn_Timer.wait_time = randf_range(1.8, 2.2 )
 		$Objects_Spawn_Timer.start()
+
 
 func _get_random_hidden_object(Object_prefix: String) -> Node2D:
 	# Получиние случайного объекта из списка спрятанных объектов
@@ -135,6 +147,7 @@ func _get_random_hidden_object(Object_prefix: String) -> Node2D:
 	objects_on_scene.append(current_object)
 	return current_object
 
+
 func _get_some_hidden_object(Object_prefix: String) -> Node2D:
 	var object_index := 0
 	var current_object := hiden_objects[object_index]
@@ -149,6 +162,7 @@ func _get_some_hidden_object(Object_prefix: String) -> Node2D:
 	objects_on_scene.append(current_object)
 	return current_object
 
+
 func _process(delta: float) -> void:
 	if not GlobalScript.stop_game:
 		for current_object in objects_on_scene:
@@ -157,6 +171,7 @@ func _process(delta: float) -> void:
 			else:
 				earse_objects_list.append(current_object)
 		_clear_object_list()
+
 
 func _spawn_random_object() -> void:
 	if !cooldown:
@@ -179,9 +194,11 @@ func _spawn_random_object() -> void:
 		$Objects_Spawn_Timer.wait_time = 0.7
 		$Objects_Spawn_Timer.start()
 
+
 func _on_objects_spawn_timer_timeout() -> void:
 	if not GlobalScript.stop_game:
 		_spawn_random_object()
+
 
 func _on_cooldown_timer_timeout() -> void:
 	cooldown = false
