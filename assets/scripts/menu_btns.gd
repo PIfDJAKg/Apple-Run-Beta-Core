@@ -22,7 +22,7 @@ func _on_play_btn_pressed() -> void:
 	Stats_Profiler._save_statistic()
 	
 	Input.mouse_mode = Input.MOUSE_MODE_HIDDEN
-	get_tree().change_scene_to_file("res://Scenes/maps/plains_game.tscn")
+	get_tree().change_scene_to_file("res://assets/scenes/maps/plains_game.tscn")
 
 func _set_to_positions():
 	var screen_size := DisplayServer.window_get_size()

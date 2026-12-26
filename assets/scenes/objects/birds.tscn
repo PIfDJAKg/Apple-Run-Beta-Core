@@ -1,6 +1,6 @@
 [gd_scene load_steps=12 format=3 uid="uid://ctcbokgmioquo"]
 
-[ext_resource type="Script" uid="uid://bv51h0n34fvhy" path="res://Scripts/birds.gd" id="1_iko3l"]
+[ext_resource type="Script" uid="uid://bv51h0n34fvhy" path="res://assets/scripts/birds.gd" id="1_iko3l"]
 [ext_resource type="Texture2D" uid="uid://b77wsxwb4lt3g" path="res://assets/textures/birds.png" id="1_v83wq"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_iko3l"]

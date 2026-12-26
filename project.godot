@@ -20,11 +20,11 @@ config/icon="res://icon.svg"
 
 [autoload]
 
-GlobalScript="*res://Scripts/global_script.gd"
-SaveConfigurations="*res://Scripts/SaveConfigurations.gd"
-Stats_Profiler="*res://Scripts/Save_statistic_to_file.gd"
-MoneyManager="*res://Scripts/MoneyManager.gd"
-AesEncrypter="*res://Scripts/aesEncrypter.gd"
+GlobalScript="*res://assets/scripts/global_script.gd"
+SaveConfigurations="*res://assets/scripts/SaveConfigurations.gd"
+Stats_Profiler="*res://assets/scripts/Save_statistic_to_file.gd"
+MoneyManager="*res://assets/scripts/MoneyManager.gd"
+AesEncrypter="*res://assets/scripts/aesEncrypter.gd"
 
 [display]
 

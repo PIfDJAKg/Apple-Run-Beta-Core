@@ -1,6 +1,6 @@
 [gd_scene load_steps=5 format=3 uid="uid://bb6exnxc6e2le"]
 
-[ext_resource type="Script" uid="uid://d3f4e007tdxra" path="res://Scripts/shifrator.gd" id="1_llg2c"]
+[ext_resource type="Script" uid="uid://d3f4e007tdxra" path="res://assets/scripts/shifrator.gd" id="1_llg2c"]
 [ext_resource type="Texture2D" uid="uid://c3w15npbytkr0" path="res://assets/textures/Objects.png" id="1_xn5v5"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_llg2c"]

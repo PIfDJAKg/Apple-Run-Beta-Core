@@ -1,8 +1,6 @@
 extends Node2D
 
 var settings_opened: bool = false
-var opened: bool = false
-var closing: bool = false
 
 func _ready() -> void:
 	_set_to_positions()
@@ -10,16 +8,12 @@ func _ready() -> void:
 	$AnimationPlayer.play("RESET")
 	$Eye_view.play("RESET")
 
-func _input(event: InputEvent) -> void:
-	if Input.is_action_just_pressed("escape"):
-		if !GlobalScript.player_dead:
-			if !opened:
-				open()
-			elif !closing:
-				close()
-
 # Перезагрузка игры
 func _on_retry_pressed() -> void:
+	var runs_count = Stats_Profiler._get_value("runs_count")
+	Stats_Profiler._set_value("runs_count", 1 + runs_count)
+	Stats_Profiler._save_statistic()
+	
 	GlobalScript.reset_all_properties()
 	
 	GlobalScript.stop_game = false
@@ -29,27 +23,36 @@ func _on_retry_pressed() -> void:
 # Вернуться в меню
 func _on_back_pressed() -> void:
 	GlobalScript.stop_game = false
-	get_tree().change_scene_to_file("res://Scenes/ui/main_menu.tscn")
+	get_tree().change_scene_to_file("res://assets/scenes/ui/main_menu.tscn")
 
 # Открытие Меню смерти
-func open() -> void:
-	opened = true
-	Input.mouse_mode = Input.MOUSE_MODE_VISIBLE
-	GlobalScript.stop_game = true
+func _open() -> void:
 	visible = true
 	$AnimationPlayer.play("open")
 	$Eye_view.play("eye_open")
+	_update_texts()
 
-func close() -> void:
-	closing = true
-	Input.mouse_mode = Input.MOUSE_MODE_HIDDEN
-	$AnimationPlayer.play_backwards("open")
-	$Eye_view.play_backwards("eye_open")
-	await get_tree().create_timer(1).timeout
-	visible = false
-	GlobalScript.stop_game = false
-	opened = false
-	closing = false
+# Обновления текста статистик
+func _update_texts() -> void:
+	var count: String = str(GlobalScript.new_record_count)
+	var record: String = str(Stats_Profiler._get_value("record"))
+	
+	# Добавление недостающих нулей
+	while len(count) < 10:
+		count = "*" + count
+	while len(record) < 10:
+		record = "*" + record
+	
+	$Buttons/texts/count.text = count
+	$Buttons/texts/record.text = record
+	
+	# Проверка побил ли игрок свой рекорд
+	if GlobalScript.new_record_count >= Stats_Profiler._get_value("record"):
+		$"Buttons/Ups".visible = false
+		$"Buttons/New_record!".visible = true
+	else:
+		$"Buttons/Ups".visible = true
+		$"Buttons/New_record!".visible = false
 		
 # Позиционирование менюшки
 func _set_to_positions():
@@ -63,6 +66,3 @@ func _on_settings_pressed() -> void:
 	$AnimationPlayer.play("close_ui")
 	settings_opened = true
 	$"../SettingsGUI"._open()
-
-func _on_continue_pressed() -> void:
-	close()

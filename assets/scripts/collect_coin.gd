@@ -1,6 +1,6 @@
 extends Control
 
-const COIN_COLLECTED = preload("res://Scenes/other/coin_collected.tscn")
+const COIN_COLLECTED = preload("res://assets/scenes/other/coin_collected.tscn")
 
 func spawn_coin(player_pos) -> void:
 	randomize()

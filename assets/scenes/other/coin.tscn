@@ -1,6 +1,6 @@
 [gd_scene load_steps=9 format=3 uid="uid://csv4lf6l12uf5"]
 
-[ext_resource type="Script" uid="uid://drpkjswyyo7wq" path="res://Scripts/coin.gd" id="1_mphlk"]
+[ext_resource type="Script" uid="uid://drpkjswyyo7wq" path="res://assets/scripts/coin.gd" id="1_mphlk"]
 [ext_resource type="Texture2D" uid="uid://cosi0qi61cs8c" path="res://assets/textures/Money.png" id="2_uwvg3"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_cragy"]

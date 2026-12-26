@@ -2,11 +2,11 @@
 
 [ext_resource type="Texture2D" uid="uid://dqeh7r7tfso4o" path="res://assets/textures/Hills_bg.png" id="1_l2pqu"]
 [ext_resource type="Texture2D" uid="uid://bx0d0ldy3h06d" path="res://assets/textures/Clouds.png" id="1_uclm5"]
-[ext_resource type="Script" uid="uid://bu3xakmjpvfpt" path="res://Scripts/scrolling_parallax.gd" id="1_wo5qq"]
+[ext_resource type="Script" uid="uid://bu3xakmjpvfpt" path="res://assets/scripts/scrolling_parallax.gd" id="1_wo5qq"]
 [ext_resource type="Texture2D" uid="uid://brs3chxthq6j" path="res://assets/textures/Sun.png" id="2_ngdvl"]
 [ext_resource type="Texture2D" uid="uid://clydbdo4m3q1t" path="res://assets/textures/Back_Stones.png" id="5_cmjql"]
 [ext_resource type="Texture2D" uid="uid://chuvjyof3okm4" path="res://assets/textures/Trees_Sprites.png" id="5_sg122"]
-[ext_resource type="PackedScene" uid="uid://ctcbokgmioquo" path="res://Scenes/objects/birds.tscn" id="5_sox5b"]
+[ext_resource type="PackedScene" uid="uid://ctcbokgmioquo" path="res://assets/scenes/objects/birds.tscn" id="5_sox5b"]
 
 [sub_resource type="Gradient" id="Gradient_4nnnn"]
 colors = PackedColorArray(0.368627, 0.619608, 1, 1, 0.988235, 0.882353, 0.964706, 1)

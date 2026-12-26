@@ -1,53 +1,57 @@
-[gd_scene load_steps=33 format=3 uid="uid://cnpnr2hyht105"]
+[gd_scene load_steps=34 format=3 uid="uid://b1qsq6de2cjnc"]
 
-[ext_resource type="Script" uid="uid://umk4dfloexb8" path="res://Scripts/pause_menu.gd" id="1_jwth1"]
-[ext_resource type="Shader" uid="uid://bpnqokv2astkd" path="res://Scripts/blur.gdshader" id="2_bfouo"]
-[ext_resource type="Texture2D" uid="uid://danj2w8ud1pkw" path="res://assets/textures/UI/menu_black1.png" id="3_wqh3t"]
-[ext_resource type="Texture2D" uid="uid://bxm0fidynsgaj" path="res://assets/textures/UI/Buttons.png" id="4_bqj3n"]
-[ext_resource type="FontFile" uid="uid://dkm447ll7ldtg" path="res://assets/textures/UI/AppleRunFont.png" id="5_c7jhf"]
-[ext_resource type="Script" uid="uid://f5iaxctlbnxx" path="res://Scripts/eye.gd" id="6_xbu6u"]
-[ext_resource type="Texture2D" uid="uid://d1vlogac202tk" path="res://assets/textures/UI/eye.png" id="7_cp667"]
+[ext_resource type="Script" uid="uid://bgplgrljvq5vm" path="res://assets/scripts/dead_menu.gd" id="1_u88bi"]
+[ext_resource type="Texture2D" uid="uid://danj2w8ud1pkw" path="res://assets/textures/UI/menu_black1.png" id="2_n0137"]
+[ext_resource type="Texture2D" uid="uid://bxm0fidynsgaj" path="res://assets/textures/UI/Buttons.png" id="3_gvyor"]
+[ext_resource type="Shader" uid="uid://bpnqokv2astkd" path="res://assets/scripts/blur.gdshader" id="5_5vivy"]
+[ext_resource type="FontFile" uid="uid://dkm447ll7ldtg" path="res://assets/textures/UI/AppleRunFont.png" id="5_sdy3c"]
+[ext_resource type="Texture2D" uid="uid://d1vlogac202tk" path="res://assets/textures/UI/eye.png" id="7_sdy3c"]
+[ext_resource type="Script" uid="uid://f5iaxctlbnxx" path="res://assets/scripts/eye.gd" id="7_y77nt"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_yo0lp"]
-shader = ExtResource("2_bfouo")
+shader = ExtResource("5_5vivy")
 shader_parameter/blur_amount = 1.0
 shader_parameter/mix_amount = 0.2
 shader_parameter/color_over = Color(0, 0, 0, 1)
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_fpvit"]
-atlas = ExtResource("4_bqj3n")
-region = Rect2(20, 20, 71, 20)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_5vivy"]
-atlas = ExtResource("4_bqj3n")
-region = Rect2(20, 80, 71, 20)
-
-[sub_resource type="LabelSettings" id="LabelSettings_y77nt"]
-font = ExtResource("5_c7jhf")
-font_size = 12
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_sdy3c"]
-atlas = ExtResource("4_bqj3n")
-region = Rect2(0, 20, 20, 20)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_y77nt"]
-atlas = ExtResource("4_bqj3n")
-region = Rect2(0, 80, 20, 20)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_pgohy"]
-atlas = ExtResource("4_bqj3n")
-region = Rect2(145, 49, 14, 14)
-
 [sub_resource type="AtlasTexture" id="AtlasTexture_r8y06"]
-atlas = ExtResource("4_bqj3n")
+atlas = ExtResource("3_gvyor")
 region = Rect2(0, 0, 96, 20)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_mb03m"]
-atlas = ExtResource("4_bqj3n")
+atlas = ExtResource("3_gvyor")
 region = Rect2(0, 60, 96, 20)
 
+[sub_resource type="LabelSettings" id="LabelSettings_y77nt"]
+font = ExtResource("5_sdy3c")
+font_size = 12
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fpvit"]
+atlas = ExtResource("3_gvyor")
+region = Rect2(20, 20, 71, 20)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5vivy"]
+atlas = ExtResource("3_gvyor")
+region = Rect2(20, 80, 71, 20)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_sdy3c"]
+atlas = ExtResource("3_gvyor")
+region = Rect2(0, 20, 20, 20)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_y77nt"]
+atlas = ExtResource("3_gvyor")
+region = Rect2(0, 80, 20, 20)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pgohy"]
+atlas = ExtResource("3_gvyor")
+region = Rect2(145, 49, 14, 14)
+
 [sub_resource type="LabelSettings" id="LabelSettings_pgohy"]
-font = ExtResource("5_c7jhf")
+font = ExtResource("5_sdy3c")
+font_size = 71
+
+[sub_resource type="LabelSettings" id="LabelSettings_0xfvk"]
+font = ExtResource("5_sdy3c")
 font_size = 71
 
 [sub_resource type="Animation" id="Animation_5vivy"]
@@ -247,19 +251,19 @@ _data = {
 }
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_570l1"]
-atlas = ExtResource("7_cp667")
+atlas = ExtResource("7_sdy3c")
 region = Rect2(0, 0, 19, 17)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_0xfvk"]
-atlas = ExtResource("7_cp667")
+atlas = ExtResource("7_sdy3c")
 region = Rect2(19, 0, 19, 17)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_82yh7"]
-atlas = ExtResource("7_cp667")
+atlas = ExtResource("7_sdy3c")
 region = Rect2(38, 0, 19, 17)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_vjdrv"]
-atlas = ExtResource("7_cp667")
+atlas = ExtResource("7_sdy3c")
 region = Rect2(57, 0, 19, 17)
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_fiw85"]
@@ -282,16 +286,15 @@ animations = [{
 "speed": 13.0
 }]
 
-[node name="Pause_menu" type="Node2D"]
-script = ExtResource("1_jwth1")
-metadata/_edit_horizontal_guides_ = [-36.0, -114.0]
+[node name="Dead_menu" type="Node2D"]
+script = ExtResource("1_u88bi")
 
 [node name="ColorRect" type="ColorRect" parent="."]
 material = SubResource("ShaderMaterial_yo0lp")
-offset_left = -4364.0
-offset_top = -1976.0
-offset_right = 4631.0
-offset_bottom = 2311.0
+offset_left = -4396.0
+offset_top = -2734.0
+offset_right = 4599.0
+offset_bottom = 1553.0
 
 [node name="Buttons" type="Control" parent="."]
 layout_mode = 3
@@ -304,20 +307,44 @@ metadata/_edit_use_anchors_ = true
 [node name="Sprite2D" type="Sprite2D" parent="Buttons"]
 modulate = Color(1, 1, 1, 0.784314)
 scale = Vector2(6, 6)
-texture = ExtResource("3_wqh3t")
+texture = ExtResource("2_n0137")
+
+[node name="GetRevive" type="TextureButton" parent="Buttons"]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = -0.35
+anchor_right = -0.35
+offset_left = -274.0
+offset_top = -78.0
+offset_right = -178.0
+offset_bottom = -58.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(6, 6)
+texture_normal = SubResource("AtlasTexture_r8y06")
+texture_pressed = SubResource("AtlasTexture_mb03m")
+
+[node name="ReviveLabel" type="Label" parent="Buttons/GetRevive"]
+layout_mode = 0
+offset_top = 1.0
+offset_right = 96.0
+offset_bottom = 19.0
+text = "Возродить - 30 ϴ"
+label_settings = SubResource("LabelSettings_y77nt")
+horizontal_alignment = 1
+vertical_alignment = 1
 
 [node name="Retry" type="TextureButton" parent="Buttons"]
 layout_mode = 0
 offset_left = -138.0
-offset_top = -6.0
+offset_top = 72.0
 offset_right = -67.0
-offset_bottom = 14.0
+offset_bottom = 92.0
 scale = Vector2(6, 6)
 texture_normal = SubResource("AtlasTexture_fpvit")
 texture_pressed = SubResource("AtlasTexture_5vivy")
-metadata/_edit_use_anchors_ = true
 
-[node name="text" type="Label" parent="Buttons/Retry"]
+[node name="RetryLabel" type="Label" parent="Buttons/Retry"]
 layout_mode = 0
 offset_top = 1.0
 offset_right = 71.0
@@ -326,17 +353,17 @@ text = "Заново"
 label_settings = SubResource("LabelSettings_y77nt")
 horizontal_alignment = 1
 vertical_alignment = 1
+metadata/_edit_use_anchors_ = true
 
 [node name="Settings" type="TextureButton" parent="Buttons"]
 layout_mode = 0
 offset_left = -288.0
-offset_top = -6.0
+offset_top = 72.0
 offset_right = -268.0
-offset_bottom = 14.0
+offset_bottom = 92.0
 scale = Vector2(6, 6)
 texture_normal = SubResource("AtlasTexture_sdy3c")
 texture_pressed = SubResource("AtlasTexture_y77nt")
-metadata/_edit_use_anchors_ = true
 
 [node name="TextureRect" type="TextureRect" parent="Buttons/Settings"]
 layout_mode = 0
@@ -350,15 +377,15 @@ metadata/_edit_use_anchors_ = true
 [node name="Back" type="TextureButton" parent="Buttons"]
 layout_mode = 0
 offset_left = -288.0
-offset_top = 144.0
+offset_top = 222.0
 offset_right = -192.0
-offset_bottom = 164.0
+offset_bottom = 242.0
 scale = Vector2(6, 6)
 texture_normal = SubResource("AtlasTexture_r8y06")
 texture_pressed = SubResource("AtlasTexture_mb03m")
 metadata/_edit_use_anchors_ = true
 
-[node name="text" type="Label" parent="Buttons/Back"]
+[node name="BackLabel" type="Label" parent="Buttons/Back"]
 layout_mode = 0
 offset_top = 1.0
 offset_right = 96.0
@@ -368,39 +395,66 @@ label_settings = SubResource("LabelSettings_y77nt")
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="Continue" type="TextureButton" parent="Buttons"]
-layout_mode = 1
-anchors_preset = -1
-anchor_top = -7.5
-anchor_bottom = -7.5
-offset_left = -288.0
-offset_top = 144.0
-offset_right = -192.0
-offset_bottom = 164.0
-scale = Vector2(6, 6)
-texture_normal = SubResource("AtlasTexture_r8y06")
-texture_pressed = SubResource("AtlasTexture_mb03m")
-metadata/_edit_use_anchors_ = true
-
-[node name="text" type="Label" parent="Buttons/Continue"]
+[node name="Score" type="Label" parent="Buttons"]
 layout_mode = 0
-offset_top = 1.0
-offset_right = 96.0
-offset_bottom = 19.0
-text = "Продолжить"
-label_settings = SubResource("LabelSettings_y77nt")
-horizontal_alignment = 1
-vertical_alignment = 1
+offset_left = -288.0
+offset_top = -251.0
+offset_right = -175.0
+offset_bottom = -185.917
+text = "счёт"
+label_settings = SubResource("LabelSettings_pgohy")
 
-[node name="pause" type="Label" parent="Buttons"]
+[node name="Rocord" type="Label" parent="Buttons"]
+layout_mode = 0
+offset_left = -288.0
+offset_top = -173.0
+offset_right = -104.0
+offset_bottom = -107.917
+text = "рекорд"
+label_settings = SubResource("LabelSettings_pgohy")
+
+[node name="Ups" type="Label" parent="Buttons"]
 layout_mode = 0
 offset_left = -193.0
-offset_top = -263.0
+offset_top = -341.0
 offset_right = 180.0
-offset_bottom = -197.917
-text = "Пауза"
+offset_bottom = -275.917
+text = "УПС!"
 label_settings = SubResource("LabelSettings_pgohy")
 horizontal_alignment = 1
+
+[node name="New_record!" type="Label" parent="Buttons"]
+visible = false
+layout_mode = 0
+offset_left = -193.0
+offset_top = -341.0
+offset_right = 180.0
+offset_bottom = -275.917
+text = "НОВЫЙ РЕКОРД!"
+label_settings = SubResource("LabelSettings_pgohy")
+
+[node name="texts" type="Control" parent="Buttons"]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="count" type="Label" parent="Buttons/texts"]
+layout_mode = 0
+offset_left = -14.0
+offset_top = -251.0
+offset_right = 288.0
+offset_bottom = -185.917
+text = "**********"
+label_settings = SubResource("LabelSettings_0xfvk")
+
+[node name="record" type="Label" parent="Buttons/texts"]
+layout_mode = 0
+offset_left = -14.0
+offset_top = -173.0
+offset_right = 288.0
+offset_bottom = -107.917
+text = "**********"
+label_settings = SubResource("LabelSettings_0xfvk")
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="."]
 libraries = {
@@ -419,7 +473,7 @@ libraries = {
 
 [node name="Eye" type="Node2D" parent="."]
 position = Vector2(-150.42, 0)
-script = ExtResource("6_xbu6u")
+script = ExtResource("7_y77nt")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Eye"]
 position = Vector2(0, 465)
@@ -434,8 +488,8 @@ offset_right = 13.8333
 offset_bottom = 14.1667
 toggle_mode = true
 
+[connection signal="pressed" from="Buttons/GetRevive" to="." method="_on_back_pressed"]
 [connection signal="pressed" from="Buttons/Retry" to="." method="_on_retry_pressed"]
 [connection signal="pressed" from="Buttons/Settings" to="." method="_on_settings_pressed"]
 [connection signal="pressed" from="Buttons/Back" to="." method="_on_back_pressed"]
-[connection signal="pressed" from="Buttons/Continue" to="." method="_on_continue_pressed"]
 [connection signal="toggled" from="Eye/AnimatedSprite2D/TextureButton" to="Eye" method="_on_texture_button_toggled"]

@@ -1,7 +1,7 @@
 extends Control
 
 var skins_directory = DirAccess.open("res://skins")
-const SKIN_BUTTON = preload("res://Scenes/ui/skin_button.tscn")
+const SKIN_BUTTON = preload("res://assets/scenes/ui/skin_button.tscn")
 
 
 func _ready() -> void:

@@ -1,6 +1,6 @@
 [gd_scene load_steps=6 format=3 uid="uid://nxw1xwkehulg"]
 
-[ext_resource type="Script" uid="uid://eqke2h1gkdrg" path="res://Scripts/run_npc.gd" id="1_faq17"]
+[ext_resource type="Script" uid="uid://eqke2h1gkdrg" path="res://assets/scripts/run_npc.gd" id="1_faq17"]
 [ext_resource type="Texture2D" uid="uid://c3w15npbytkr0" path="res://assets/textures/Objects.png" id="2_m5a7j"]
 [ext_resource type="SpriteFrames" uid="uid://bnos2jexh6f8a" path="res://npc skins/yellow.tres" id="3_m5a7j"]
 

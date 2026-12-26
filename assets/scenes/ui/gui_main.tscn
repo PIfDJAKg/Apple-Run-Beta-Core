@@ -1,17 +1,17 @@
 [gd_scene load_steps=47 format=3 uid="uid://c18k2nw6nls5k"]
 
-[ext_resource type="Script" uid="uid://wmt8iq2fkga3" path="res://Scripts/counter.gd" id="1_80fv1"]
+[ext_resource type="Script" uid="uid://wmt8iq2fkga3" path="res://assets/scripts/counter.gd" id="1_80fv1"]
 [ext_resource type="Texture2D" uid="uid://ckbvrfhxy605x" path="res://assets/textures/UI/record_panels.png" id="2_kt34w"]
-[ext_resource type="PackedScene" uid="uid://vgrk1606v2ef" path="res://Scenes/other/dead_particles.tscn" id="2_nrbc5"]
-[ext_resource type="Script" uid="uid://jdrspxldw7ju" path="res://Scripts/fps_counter.gd" id="4_kt34w"]
+[ext_resource type="PackedScene" uid="uid://vgrk1606v2ef" path="res://assets/scenes/other/dead_particles.tscn" id="2_nrbc5"]
+[ext_resource type="Script" uid="uid://jdrspxldw7ju" path="res://assets/scripts/fps_counter.gd" id="4_kt34w"]
 [ext_resource type="AudioStream" uid="uid://fnhckv1xmgtn" path="res://assets/sounds/184377cd32b3fe6.mp3" id="5_efqkv"]
 [ext_resource type="Texture2D" uid="uid://gxb2i2g5x8jh" path="res://assets/textures/UI/New_score.png" id="5_kocaq"]
 [ext_resource type="FontFile" uid="uid://dkm447ll7ldtg" path="res://assets/textures/UI/AppleRunFont.png" id="5_wvdy1"]
-[ext_resource type="Script" uid="uid://cglj5e18n1yon" path="res://Scripts/money_bar.gd" id="6_ga03q"]
+[ext_resource type="Script" uid="uid://cglj5e18n1yon" path="res://assets/scripts/money_bar.gd" id="6_ga03q"]
 [ext_resource type="Texture2D" uid="uid://bpy8c6exdymkv" path="res://assets/textures/UI/Money_Bar_Sprites.png" id="7_wvdy1"]
-[ext_resource type="Script" uid="uid://wvsnebwypb13" path="res://Scripts/collect_coin.gd" id="8_6jny5"]
+[ext_resource type="Script" uid="uid://wvsnebwypb13" path="res://assets/scripts/collect_coin.gd" id="8_6jny5"]
 [ext_resource type="Texture2D" uid="uid://bxm0fidynsgaj" path="res://assets/textures/UI/Buttons.png" id="9_m8ox8"]
-[ext_resource type="Script" uid="uid://dsxvcpy7hnam4" path="res://Scripts/pause_button.gd" id="10_aggm0"]
+[ext_resource type="Script" uid="uid://dsxvcpy7hnam4" path="res://assets/scripts/pause_button.gd" id="10_aggm0"]
 
 [sub_resource type="Animation" id="Animation_e27x1"]
 length = 0.001

@@ -1,12 +1,12 @@
 [gd_scene load_steps=41 format=3 uid="uid://tg1uspbe541d"]
 
-[ext_resource type="Script" uid="uid://cfom1qe5hfiyv" path="res://Scripts/settings_gui.gd" id="1_y6sk3"]
+[ext_resource type="Script" uid="uid://cfom1qe5hfiyv" path="res://assets/scripts/settings_gui.gd" id="1_y6sk3"]
 [ext_resource type="Texture2D" uid="uid://c34cdf2pd80k0" path="res://assets/textures/UI/menu_black2.png" id="2_pcfvc"]
 [ext_resource type="Texture2D" uid="uid://7xdyvdngvr5s" path="res://assets/textures/UI/Texts_rus.png" id="3_4kuln"]
 [ext_resource type="FontFile" uid="uid://dkm447ll7ldtg" path="res://assets/textures/UI/AppleRunFont.png" id="4_2r8u2"]
 [ext_resource type="Texture2D" uid="uid://bxm0fidynsgaj" path="res://assets/textures/UI/Buttons.png" id="4_medjw"]
-[ext_resource type="Script" uid="uid://svvfjbk6kka4" path="res://Scripts/toggle_button.gd" id="5_pcfvc"]
-[ext_resource type="Script" uid="uid://ch0ithfa6oq8d" path="res://Scripts/h_slider.gd" id="6_4kuln"]
+[ext_resource type="Script" uid="uid://svvfjbk6kka4" path="res://assets/scripts/toggle_button.gd" id="5_pcfvc"]
+[ext_resource type="Script" uid="uid://ch0ithfa6oq8d" path="res://assets/scripts/h_slider.gd" id="6_4kuln"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_2r8u2"]
 atlas = ExtResource("3_4kuln")

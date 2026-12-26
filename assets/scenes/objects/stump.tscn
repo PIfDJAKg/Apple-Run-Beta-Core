@@ -32,4 +32,4 @@ position = Vector2(-75, -57.25)
 shape = SubResource("RectangleShape2D_c5psr")
 
 [node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="stump"]
-polygon = PackedVector2Array(27, -57, 51, -89, 81, -89, 91, -77, 95, -83, 117, -84, 139, -66, 172, -83, 200, -83, 213, -69, 218, -53, 218, -31, 218, 0, 26, -1)
+polygon = PackedVector2Array(27, -57, 51, -89, 81, -89, 200, -83, 213, -69, 218, -53, 218, -31, 218, 0, 26, -1)

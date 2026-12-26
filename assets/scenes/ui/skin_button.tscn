@@ -1,6 +1,6 @@
 [gd_scene load_steps=12 format=3 uid="uid://bnd6g8qucicoo"]
 
-[ext_resource type="Script" uid="uid://bvoug24jsh0np" path="res://Scripts/skin_button.gd" id="1_n81wv"]
+[ext_resource type="Script" uid="uid://bvoug24jsh0np" path="res://assets/scripts/skin_button.gd" id="1_n81wv"]
 [ext_resource type="Texture2D" uid="uid://bxm0fidynsgaj" path="res://assets/textures/UI/Buttons.png" id="2_8cv1y"]
 [ext_resource type="Texture2D" uid="uid://01fj3c6p7w5q" path="res://assets/textures/UI/Icons.png" id="3_cfqfb"]
 [ext_resource type="FontFile" uid="uid://dkm447ll7ldtg" path="res://assets/textures/UI/AppleRunFont.png" id="4_8cv1y"]

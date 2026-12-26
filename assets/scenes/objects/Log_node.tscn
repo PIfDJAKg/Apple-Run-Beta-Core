@@ -1,6 +1,6 @@
 [gd_scene load_steps=9 format=3 uid="uid://bi3nmbcst6poq"]
 
-[ext_resource type="Script" uid="uid://bqh3fpb61e6qi" path="res://Scripts/log.gd" id="1_6lrh6"]
+[ext_resource type="Script" uid="uid://bqh3fpb61e6qi" path="res://assets/scripts/log.gd" id="1_6lrh6"]
 [ext_resource type="Texture2D" uid="uid://c3mm38s88c62k" path="res://assets/textures/Log.png" id="2_i06e0"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_djaq0"]
