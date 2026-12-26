@@ -1,9 +1,4 @@
-# Apple-Run-Beta
+# AppleRUN Beta Core
 
-Исходный код Apple RUN
-
-Apple RUN — простая игра-платформер, суть которой заключается в том, чтобы бегать и перепрыгивать через препятствия, а иногда и не перепрыгивать их.
-
-Версия игры 0.1.0
-
-Используйте исходный код игры свободно
+AppleRUN Beta Core - it's a modified version of original AppleRUN game from Ndeshka -> my vision of this game.
+This game has nothing in common with the original project, other than the source code.
