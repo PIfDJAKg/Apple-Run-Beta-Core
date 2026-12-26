@@ -3,6 +3,8 @@ extends Control
 var money: int = 0
 
 func _ready() -> void:
+	var start_money_count: int = MoneyManager.load_file()
+	add_money_to_count(start_money_count)
 	_update_counter_position()
 
 # Позиционирование с боку экрана

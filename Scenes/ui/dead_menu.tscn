@@ -14,6 +14,18 @@ shader_parameter/blur_amount = 1.0
 shader_parameter/mix_amount = 0.2
 shader_parameter/color_over = Color(0, 0, 0, 1)
 
+[sub_resource type="AtlasTexture" id="AtlasTexture_r8y06"]
+atlas = ExtResource("3_gvyor")
+region = Rect2(0, 0, 96, 20)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mb03m"]
+atlas = ExtResource("3_gvyor")
+region = Rect2(0, 60, 96, 20)
+
+[sub_resource type="LabelSettings" id="LabelSettings_y77nt"]
+font = ExtResource("5_sdy3c")
+font_size = 12
+
 [sub_resource type="AtlasTexture" id="AtlasTexture_fpvit"]
 atlas = ExtResource("3_gvyor")
 region = Rect2(20, 20, 71, 20)
@@ -21,10 +33,6 @@ region = Rect2(20, 20, 71, 20)
 [sub_resource type="AtlasTexture" id="AtlasTexture_5vivy"]
 atlas = ExtResource("3_gvyor")
 region = Rect2(20, 80, 71, 20)
-
-[sub_resource type="LabelSettings" id="LabelSettings_y77nt"]
-font = ExtResource("5_sdy3c")
-font_size = 12
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_sdy3c"]
 atlas = ExtResource("3_gvyor")
@@ -37,14 +45,6 @@ region = Rect2(0, 80, 20, 20)
 [sub_resource type="AtlasTexture" id="AtlasTexture_pgohy"]
 atlas = ExtResource("3_gvyor")
 region = Rect2(145, 49, 14, 14)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_r8y06"]
-atlas = ExtResource("3_gvyor")
-region = Rect2(0, 0, 96, 20)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_mb03m"]
-atlas = ExtResource("3_gvyor")
-region = Rect2(0, 60, 96, 20)
 
 [sub_resource type="LabelSettings" id="LabelSettings_pgohy"]
 font = ExtResource("5_sdy3c")
@@ -288,15 +288,13 @@ animations = [{
 
 [node name="Dead_menu" type="Node2D"]
 script = ExtResource("1_u88bi")
-metadata/_edit_horizontal_guides_ = [-36.0, -114.0]
-metadata/_edit_vertical_guides_ = [1144.0, 842.0]
 
 [node name="ColorRect" type="ColorRect" parent="."]
 material = SubResource("ShaderMaterial_yo0lp")
-offset_left = -4364.0
-offset_top = -1976.0
-offset_right = 4631.0
-offset_bottom = 2311.0
+offset_left = -4396.0
+offset_top = -2734.0
+offset_right = 4599.0
+offset_bottom = 1553.0
 
 [node name="Buttons" type="Control" parent="."]
 layout_mode = 3
@@ -311,18 +309,42 @@ modulate = Color(1, 1, 1, 0.784314)
 scale = Vector2(6, 6)
 texture = ExtResource("2_n0137")
 
+[node name="GetRevive" type="TextureButton" parent="Buttons"]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = -0.35
+anchor_right = -0.35
+offset_left = -274.0
+offset_top = -78.0
+offset_right = -178.0
+offset_bottom = -58.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(6, 6)
+texture_normal = SubResource("AtlasTexture_r8y06")
+texture_pressed = SubResource("AtlasTexture_mb03m")
+
+[node name="ReviveLabel" type="Label" parent="Buttons/GetRevive"]
+layout_mode = 0
+offset_top = 1.0
+offset_right = 96.0
+offset_bottom = 19.0
+text = "Возродить - 30 ϴ	"
+label_settings = SubResource("LabelSettings_y77nt")
+horizontal_alignment = 1
+vertical_alignment = 1
+
 [node name="Retry" type="TextureButton" parent="Buttons"]
 layout_mode = 0
 offset_left = -138.0
-offset_top = -6.0
+offset_top = 72.0
 offset_right = -67.0
-offset_bottom = 14.0
+offset_bottom = 92.0
 scale = Vector2(6, 6)
 texture_normal = SubResource("AtlasTexture_fpvit")
 texture_pressed = SubResource("AtlasTexture_5vivy")
-metadata/_edit_use_anchors_ = true
 
-[node name="Score" type="Label" parent="Buttons/Retry"]
+[node name="RetryLabel" type="Label" parent="Buttons/Retry"]
 layout_mode = 0
 offset_top = 1.0
 offset_right = 71.0
@@ -331,17 +353,17 @@ text = "Заново"
 label_settings = SubResource("LabelSettings_y77nt")
 horizontal_alignment = 1
 vertical_alignment = 1
+metadata/_edit_use_anchors_ = true
 
 [node name="Settings" type="TextureButton" parent="Buttons"]
 layout_mode = 0
 offset_left = -288.0
-offset_top = -6.0
+offset_top = 72.0
 offset_right = -268.0
-offset_bottom = 14.0
+offset_bottom = 92.0
 scale = Vector2(6, 6)
 texture_normal = SubResource("AtlasTexture_sdy3c")
 texture_pressed = SubResource("AtlasTexture_y77nt")
-metadata/_edit_use_anchors_ = true
 
 [node name="TextureRect" type="TextureRect" parent="Buttons/Settings"]
 layout_mode = 0
@@ -355,15 +377,15 @@ metadata/_edit_use_anchors_ = true
 [node name="Back" type="TextureButton" parent="Buttons"]
 layout_mode = 0
 offset_left = -288.0
-offset_top = 144.0
+offset_top = 222.0
 offset_right = -192.0
-offset_bottom = 164.0
+offset_bottom = 242.0
 scale = Vector2(6, 6)
 texture_normal = SubResource("AtlasTexture_r8y06")
 texture_pressed = SubResource("AtlasTexture_mb03m")
 metadata/_edit_use_anchors_ = true
 
-[node name="Score" type="Label" parent="Buttons/Back"]
+[node name="BackLabel" type="Label" parent="Buttons/Back"]
 layout_mode = 0
 offset_top = 1.0
 offset_right = 96.0
@@ -376,27 +398,27 @@ vertical_alignment = 1
 [node name="Score" type="Label" parent="Buttons"]
 layout_mode = 0
 offset_left = -288.0
-offset_top = -173.0
+offset_top = -251.0
 offset_right = -175.0
-offset_bottom = -107.917
+offset_bottom = -185.917
 text = "счёт"
 label_settings = SubResource("LabelSettings_pgohy")
 
 [node name="Rocord" type="Label" parent="Buttons"]
 layout_mode = 0
 offset_left = -288.0
-offset_top = -95.0
-offset_right = -175.0
-offset_bottom = -29.9167
+offset_top = -173.0
+offset_right = -104.0
+offset_bottom = -107.917
 text = "рекорд"
 label_settings = SubResource("LabelSettings_pgohy")
 
 [node name="Ups" type="Label" parent="Buttons"]
 layout_mode = 0
 offset_left = -193.0
-offset_top = -263.0
+offset_top = -341.0
 offset_right = 180.0
-offset_bottom = -197.917
+offset_bottom = -275.917
 text = "УПС!"
 label_settings = SubResource("LabelSettings_pgohy")
 horizontal_alignment = 1
@@ -405,9 +427,9 @@ horizontal_alignment = 1
 visible = false
 layout_mode = 0
 offset_left = -193.0
-offset_top = -263.0
+offset_top = -341.0
 offset_right = 180.0
-offset_bottom = -197.917
+offset_bottom = -275.917
 text = "НОВЫЙ РЕКОРД!"
 label_settings = SubResource("LabelSettings_pgohy")
 
@@ -419,18 +441,18 @@ offset_bottom = 40.0
 [node name="count" type="Label" parent="Buttons/texts"]
 layout_mode = 0
 offset_left = -14.0
-offset_top = -173.0
+offset_top = -251.0
 offset_right = 288.0
-offset_bottom = -107.917
+offset_bottom = -185.917
 text = "**********"
 label_settings = SubResource("LabelSettings_0xfvk")
 
 [node name="record" type="Label" parent="Buttons/texts"]
 layout_mode = 0
 offset_left = -14.0
-offset_top = -95.0
+offset_top = -173.0
 offset_right = 288.0
-offset_bottom = -29.9167
+offset_bottom = -107.917
 text = "**********"
 label_settings = SubResource("LabelSettings_0xfvk")
 
@@ -466,6 +488,7 @@ offset_right = 13.8333
 offset_bottom = 14.1667
 toggle_mode = true
 
+[connection signal="pressed" from="Buttons/GetRevive" to="." method="_on_back_pressed"]
 [connection signal="pressed" from="Buttons/Retry" to="." method="_on_retry_pressed"]
 [connection signal="pressed" from="Buttons/Settings" to="." method="_on_settings_pressed"]
 [connection signal="pressed" from="Buttons/Back" to="." method="_on_back_pressed"]
